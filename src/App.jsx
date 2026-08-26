@@ -17,11 +17,29 @@ const heroSlides = [
   { image: '77a362626ca38286.jpg', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
 ]
 
+const roomFacilities = ['AC Rooms', 'Wi-Fi', 'Laundry', '40" LED TV', 'Wakeup Call', '24/7 Help Desk', '24/7 Power Backup', 'Free Parking', '24/7 Hot Shower', 'Safe & Secure Camera']
+
 const rooms = [
-  { name: 'Premium Deluxe Room', price: '₹1,600 – ₹1,800', image: 'room-premium-deluxe.jpeg', rates: ['1 Person — ₹1,600', '2 Persons — ₹1,800'], wide: true },
-  { name: 'Premium Twin Room', price: '₹1,800', image: 'room-premium-twin.jpeg', rates: ['Room tariff — ₹1,800'], wide: true },
-  { name: 'Suite Room', price: '₹2,000 – ₹2,400', image: 'room-suite.jpeg', rates: ['1 Person — ₹2,000', '2 Persons — ₹2,400'], wide: true },
-  { name: 'Family Room', price: '₹3,000 – ₹3,500', image: 'room-family.jpeg', rates: ['3 Persons — ₹3,000', '4 Persons — ₹3,500'], wide: true },
+  {
+    name: 'Premium Deluxe AC', price: '₹1,600 – ₹1,800', image: 'room-premium-deluxe.jpeg', rates: ['1 Person — ₹1,600', '2 Persons — ₹1,800'], wide: true,
+    space: '300 sq ft', bed: 'King Bed',
+    description: 'Discover the pinnacle of executive elegance in our Premium Deluxe King sized bed rooms with sleek design elements. Our Premium Deluxe Rooms provide an ideal setting for business travelers and discerning guests alike. Elevate your stay to new heights of luxury and refinement in our Premium Deluxe Rooms.',
+  },
+  {
+    name: 'Premium Twin AC', price: '₹1,800', image: 'room-premium-twin.jpeg', rates: ['Room tariff — ₹1,800'], wide: true,
+    space: '250 sq ft', bed: 'Twin Bed',
+    description: 'Premium Twin Rooms are designed with the utmost comfort with two separate beds in mind. Our rooms provide a tranquil retreat. Relax and rejuvenate in a well-appointed space adorned with tasteful furnishings and modern amenities. Experience the perfect blend of comfort and affordability in our welcoming Premium Twin Rooms.',
+  },
+  {
+    name: 'Master Suite AC', price: '₹2,000 – ₹2,400', image: 'room-suite.jpeg', rates: ['1 Person — ₹2,000', '2 Persons — ₹2,400'], wide: true,
+    space: '400 sq ft', bed: 'King Bed',
+    description: 'The elegantly designed 400 sq ft Master Suite offers a separate living room and work desk. Catch up on your favorite TV shows and work with unlimited Wi-Fi access. Enjoy additional complimentary amenities, great city views, a walk-in wardrobe and bathrooms.',
+  },
+  {
+    name: 'Family Suite AC', price: '₹3,000 – ₹3,500', image: 'room-family.jpeg', rates: ['3 Persons — ₹3,000', '4 Persons — ₹3,500'], wide: true,
+    space: '450 sq ft', bed: 'King Bed',
+    description: 'Indulge in the ultimate luxury and exclusivity of our Family Suite, which offers two king sized beds and two restrooms. Step into a world of refined elegance and sophistication. Experience a truly elevated stay and embrace a world of indulgence in our extraordinary Family Suite Rooms.',
+  },
 ]
 
 const experiences = [
@@ -282,7 +300,7 @@ function AboutPromise() {
 function Rooms() {
   return (
     <section className="rooms section"><div className="container"><Reveal as="p" className="eyebrow">Hotel Adhikrishna Arcade</Reveal><Reveal as="h2" className="section-title rooms-title">Our Rooms</Reveal><Reveal as="p" className="rooms-intro">Clean, air-conditioned rooms designed for a comfortable rest whether you&apos;re staying for one night or several days. Every room is maintained with fresh housekeeping and equipped with the essentials for a relaxed stay.</Reveal><div className="room-grid">
-      {rooms.map((room) => <Reveal as="article" key={room.name} className={`room-card${room.wide ? ' room-wide' : ''}`}><img src={asset(room.image)} alt={room.name} /><a className="booking-ribbon" href={whatsappUrl(`Hello, I would like to check availability for the ${room.name}.`)} target="_blank" rel="noreferrer">WhatsApp</a><div className="room-info"><p>{room.price} / Night</p><h3>{room.name}</h3><span className="room-line" /><ul className="room-rate-list">{room.rates.map((rate) => <li key={rate}>{rate}</li>)}</ul><div className="room-more"><span>Extra bed or extra person ₹300</span><a href={whatsappUrl(`Hello, I would like to book the ${room.name}.`)} target="_blank" rel="noreferrer">Enquire →</a></div></div></Reveal>)}
+      {rooms.map((room) => <Reveal as="article" key={room.name} className={`room-card${room.wide ? ' room-wide' : ''}`}><div className="room-visual"><img src={asset(room.image)} alt={room.name} /><a className="booking-ribbon" href={whatsappUrl(`Hello, I would like to check availability for the ${room.name}.`)} target="_blank" rel="noreferrer">WhatsApp</a><div className="room-info"><p>{room.price} / Night</p><h3>{room.name}</h3><span className="room-line" /><ul className="room-rate-list">{room.rates.map((rate) => <li key={rate}>{rate}</li>)}</ul><div className="room-more"><span>Extra bed or extra person ₹300</span><a href={whatsappUrl(`Hello, I would like to book the ${room.name}.`)} target="_blank" rel="noreferrer">Enquire →</a></div></div></div><div className="room-text-container"><div className="room-specs"><div><small>Room Space</small><strong>{room.space}</strong></div><div><small>Room Bed</small><strong>{room.bed}</strong></div></div><p className="room-description">{room.description}</p><div className="room-facilities"><p className="eyebrow">Facilities</p><ul>{roomFacilities.map((facility) => <li key={facility}>{facility}</li>)}</ul></div><p className="room-request-note">* Hair Dryer, Iron Box and Iron Pan on request</p></div></Reveal>)}
     </div></div></section>
   )
 }
