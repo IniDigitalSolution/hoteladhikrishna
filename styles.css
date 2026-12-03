@@ -158,3 +158,4 @@ textarea{font:inherit}
 @media (max-width:650px){
   .booking-layout{padding:70px 0}.availability-form{padding:30px 24px}.booking-form-grid{grid-template-columns:1fr;gap:15px}.booking-form-grid .field-full{grid-column:auto}.availability-form h2{font-size:30px}.availability-form button{font-size:12px;letter-spacing:2px}
 }
+.ini-credit{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:12px;font-size:13px;color:#aaa}.ini-credit img{height:24px;width:auto;opacity:.85;transition:opacity .2s}.ini-credit:hover img{opacity:1}
