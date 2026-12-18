@@ -193,7 +193,7 @@ function Header({ scrolled, menuOpen, setMenuOpen }) {
     <header className={`site-header${scrolled ? ' scrolled' : ''}`}>
       <div className="nav-shell">
         <Link className="brand" to="/" aria-label="Hotel Adhikrishna Arcade home" onClick={closeMenu}>
-          <img className="brand-logo" src={asset(scrolled ? 'adhikrishna-arcade-logo.png' : 'adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" />
+          <img className="brand-logo" src={asset(scrolled ? 'adhikrishna-arcade-logo.png' : 'adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" width="376" height="159" />
         </Link>
         <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} onClick={() => setMenuOpen((value) => !value)}><span /><span /><span /></button>
         <nav className={`main-nav${menuOpen ? ' open' : ''}`} aria-label="Primary navigation">
@@ -351,9 +351,9 @@ function Experiences() {
 }
 
 function ExperiencePair({ item, imageFirst }) {
-  const image = <Reveal as="img" src={asset(item.image)} alt={item.title} />
+  const image = <Reveal as="img" src={asset(item.image)} alt={item.title} width="1920" height="1280" loading="lazy" />
   const copyBlocks = Array.isArray(item.copy) ? item.copy : [item.copy]
-  const copy = <Reveal className="experience-copy"><p className="eyebrow">{item.eyebrow}</p><h2>{item.title}</h2>{copyBlocks.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<Link className="gold-btn" to="/contact-us">Learn More</Link></Reveal>
+  const copy = <Reveal className="experience-copy"><p className="eyebrow">{item.eyebrow}</p><h2>{item.title}</h2>{copyBlocks.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<Link className="gold-btn" to="/contact-us">Contact Us to Book</Link></Reveal>
   return <>{imageFirst ? image : copy}{imageFirst ? copy : image}</>
 }
 
@@ -371,7 +371,7 @@ function ContactPage({ onSubmit }) {
 }
 
 function Footer() {
-  return <footer className="footer"><div className="container footer-grid"><div><img className="footer-logo" src={asset('adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" /><h3>About Hotel</h3><p>Hotel Adhikrishna Arcade is a comfortable city hotel near Erode Bus Stand, well suited to business travellers, families and transit guests.</p></div><div><h3>Explore</h3><nav aria-label="Footer">{navItems.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</nav></div><div><h3>Contact</h3><p>Nachiappa Road, near Erode Bus Stand<br />Erode, Tamil Nadu</p><a className="footer-phone" href={`tel:${HOTEL_PHONE_LINK}`}>☎ {HOTEL_PHONE_DISPLAY}</a><a className="footer-directions" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a></div></div><div className="copyright">© Copyright {new Date().getFullYear()} by Hotel Adhikrishna Arcade<a className="ini-credit" href="https://www.inidigitalsolutions.com/" target="_blank" rel="noopener">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width="99" height="30" loading="lazy" /></a></div></footer>
+  return <footer className="footer"><div className="container footer-grid"><div><img className="footer-logo" src={asset('adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" width="376" height="159" loading="lazy" /><h3>About Hotel</h3><p>Hotel Adhikrishna Arcade is a comfortable city hotel near Erode Bus Stand, well suited to business travellers, families and transit guests.</p></div><div><h3>Explore</h3><nav aria-label="Footer">{navItems.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</nav></div><div><h3>Contact</h3><p>Nachiappa Road, near Erode Bus Stand<br />Erode, Tamil Nadu</p><a className="footer-phone" href={`tel:${HOTEL_PHONE_LINK}`}>☎ {HOTEL_PHONE_DISPLAY}</a><a className="footer-directions" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a></div></div><div className="copyright">© Copyright {new Date().getFullYear()} by Hotel Adhikrishna Arcade<a className="ini-credit" href="https://www.inidigitalsolutions.com/" target="_blank" rel="noopener">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width="99" height="30" loading="lazy" /></a></div></footer>
 }
 
 function FloatingWhatsApp() {
