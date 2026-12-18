@@ -8,13 +8,13 @@ const HOTEL_PHONE_DISPLAY = '+91 73300 22277'
 const MAPS_URL = 'https://maps.app.goo.gl/JoCC5cogbFv8zFxE8'
 const MAPS_EMBED_URL = 'https://www.google.com/maps?q=Hotel%20Adhikrishna%20Arcade%2C%20Erode%2C%20Tamil%20Nadu&output=embed'
 const PROMO_VIDEO_URL = 'https://www.youtube.com/embed/mt0M7PtS8Zk?autoplay=1'
-const PROMO_VIDEO_THUMBNAIL = asset('promo-video-preview.png')
+const PROMO_VIDEO_THUMBNAIL = asset('promo-video-preview.webp')
 const whatsappUrl = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 
 const heroSlides = [
-  { image: '8f5554b86d1f86b3.jpg', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
-  { image: 'd5ddf7bd1f02f424.jpg', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
-  { image: '77a362626ca38286.jpg', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
+  { image: '8f5554b86d1f86b3.webp', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
+  { image: 'd5ddf7bd1f02f424.webp', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
+  { image: '77a362626ca38286.webp', kicker: 'Hotel Adhikrishna Arcade', title: ['Comfortable Stay', 'Near Erode Bus Stand'] },
 ]
 
 const roomFacilities = ['AC Rooms', 'Wi-Fi', 'Laundry', '40" LED TV', 'Wakeup Call', '24/7 Help Desk', '24/7 Power Backup', 'Free Parking', '24/7 Hot Shower', 'Safe & Secure Camera']
@@ -44,7 +44,7 @@ const rooms = [
 
 const experiences = [
   {
-    image: 'restaurant-section.jpg',
+    image: 'restaurant-section.webp',
     eyebrow: 'Near Bus Stand',
     title: 'Hotel in Erode Near Bus Stand | Hotel Adhikrishna Arcade',
     copy: [
@@ -53,7 +53,7 @@ const experiences = [
     ],
   },
   {
-    image: 'spa-section.jpg',
+    image: 'spa-section.webp',
     eyebrow: 'Near Railway Station',
     title: 'Best Hotel Near Erode Railway Station | Hotel Adhikrishna Arcade',
     copy: [
@@ -62,7 +62,7 @@ const experiences = [
     ],
   },
   {
-    image: 'fitness-section.jpg',
+    image: 'fitness-section.webp',
     eyebrow: 'Best Hotel in Erode',
     title: 'Best Hotel in Erode | Hotel Adhikrishna Arcade',
     copy: [
@@ -111,7 +111,7 @@ const gallery = [
   ['room-family.jpeg', 'Family Room', 'Rooms'],
   ['gallery-hotel-near-railway-station.jpeg', 'Hotel Exterior at Night', 'Hotel'],
   ['gallery-best-hotel-bus-stand.jpeg', 'Hotel Entrance & Lobby', 'Hotel'],
-  ['gallery-adhikrishna-arcade-bus-stand.jpeg', 'Lobby & Elevator', 'Hotel'],
+  ['gallery-adhikrishna-arcade-bus-stand.webp', 'Lobby & Elevator', 'Hotel'],
   ['gallery-hotel-near-bus-stand.jpeg', 'Hotel Signage Near Bus Stand', 'Hotel'],
   ['gallery-hotel-stay-railway-station-road.jpeg', 'Spacious Room Interior', 'Rooms'],
   ['gallery-cheap-room-railway-station.jpeg', 'Twin Bed Room Interior', 'Rooms'],
@@ -119,7 +119,7 @@ const gallery = [
   ['gallery-hotel-rooms-bus-stand-area.jpeg', 'Room TV & Wardrobe Unit', 'Rooms'],
   ['gallery-deluxe-room-bus-stand.jpeg', 'Clean Attached Bathroom', 'Rooms'],
   ['gallery-affordable-price-hotel-room.jpeg', 'Modern Attached Bathroom', 'Rooms'],
-  ['gallery-adhikrishna-arcade.jpeg', 'Hotel Adhikrishna Arcade, Erode', 'Hotel', 'contain'],
+  ['gallery-adhikrishna-arcade.webp', 'Hotel Adhikrishna Arcade, Erode', 'Hotel', 'contain'],
   ['gallery-budget-hotel-railway-station.jpeg', 'Budget Hotel Near Erode Railway Station', 'Hotel', 'contain'],
 ]
 
@@ -156,35 +156,34 @@ const navItems = [
   ['/contact-us', 'Contact'],
 ]
 
+const SITE_URL = 'https://www.hoteladhikrishna.com'
+
+const notFoundMeta = {
+  title: 'Page Not Found | Hotel Adhikrishna Arcade, Erode',
+  description: 'This page does not exist. Visit the Hotel Adhikrishna Arcade home page to see our rooms near Erode Bus Stand.',
+}
+
 const defaultMeta = {
-  title: 'Hotel Near Erode Bus Stand | Hotel Adhikrishna Arcade',
-  description: 'Book Hotel Adhikrishna Arcade, a comfortable hotel near Erode Bus Stand with AC rooms, free Wi-Fi & parking. Ideal for business, family & transit stays.',
+  title: "Hotel Near Erode Bus Stand | Hotel Adhikrishna Arcade",
+  description: "Book Hotel Adhikrishna Arcade, a comfortable hotel near Erode Bus Stand with AC rooms, free Wi-Fi and parking. Ideal for business, family and transit stays.",
 }
 
 const pageMeta = {
-  '/about': {
-    title: 'About Us | Hotel Adhikrishna Arcade, Erode',
-    description: 'Learn about Hotel Adhikrishna Arcade, a comfortable hotel near Erode Bus Stand offering AC rooms and easy access for business, family & transit travellers.',
-  },
   '/about-us': {
-    title: 'About Us | Hotel Adhikrishna Arcade, Erode',
-    description: 'Learn about Hotel Adhikrishna Arcade, a comfortable hotel near Erode Bus Stand offering AC rooms and easy access for business, family & transit travellers.',
+    title: "About Us | Hotel Adhikrishna Arcade, Erode",
+    description: "Learn about Hotel Adhikrishna Arcade, a comfortable hotel near Erode Bus Stand offering AC rooms and easy access for business, family and transit travellers.",
   },
   '/rooms': {
-    title: 'Rooms & Rates | Hotel Adhikrishna Arcade, Erode',
-    description: 'Explore room categories and rates at Hotel Adhikrishna Arcade — comfortable AC rooms near Erode Bus Stand with Wi-Fi, room service & easy booking.',
+    title: "AC Rooms from ₹1,600 | Hotel Adhikrishna Arcade, Erode",
+    description: "AC rooms near Erode Bus Stand from ₹1,600 a night: Premium Deluxe, Premium Twin, Master Suite and Family Suite with Wi-Fi, LED TV and free parking.",
   },
   '/gallery': {
-    title: 'Photo Gallery | Hotel Adhikrishna Arcade, Erode',
-    description: 'Take a look inside Hotel Adhikrishna Arcade — photos of our AC rooms, facilities & hotel near Erode Bus Stand. See where you\'ll stay before you book.',
-  },
-  '/contact': {
-    title: 'Contact Us | Hotel Adhikrishna Arcade, Erode',
-    description: 'Get in touch with Hotel Adhikrishna Arcade near Erode Bus Stand for room availability, bookings & enquiries. Call +91 73300 22277 or visit us',
+    title: "Photo Gallery | Hotel Adhikrishna Arcade, Erode",
+    description: "Photos of Hotel Adhikrishna Arcade near Erode Bus Stand: our AC rooms, suites and facilities. See where you will stay before you book.",
   },
   '/contact-us': {
-    title: 'Contact Us | Hotel Adhikrishna Arcade, Erode',
-    description: 'Get in touch with Hotel Adhikrishna Arcade near Erode Bus Stand for room availability, bookings & enquiries. Call +91 73300 22277 or visit us',
+    title: "Contact Us | Hotel Adhikrishna Arcade, Erode",
+    description: "Contact Hotel Adhikrishna Arcade on Nachiappa Road near Erode Bus Stand for room availability and bookings. Call or WhatsApp +91 73300 22277.",
   },
 }
 
@@ -251,7 +250,7 @@ function About() {
   return (
     <section className="about section"><div className="container about-grid">
       <Reveal className="about-copy"><p className="eyebrow">About Hotel Adhikrishna Arcade</p><h2>Comfortable Stay Near<br />Erode Bus Stand</h2><p>Hotel Adhikrishna Arcade is a city hotel in Erode, built for travellers who want a stay that&apos;s easy to reach, comfortable and hassle-free. Located close to Erode Bus Stand on Nachiappa Road, we&apos;re a practical choice whether you&apos;re arriving by bus, passing through Erode or planning a longer stay for business, family or personal reasons.</p><p>Every guest comes to Erode with a different purpose — a business meeting, a family function, a shopping trip, a temple visit or simply an overnight halt before continuing onward. Hotel Adhikrishna Arcade is designed around these everyday travel needs, giving guests a comfortable base to return to at the end of a busy day.</p><Reservation label="Call to book" /></Reveal>
-      <Reveal className="about-images"><img className="about-one" src={asset('7276943ee58ea5c6.jpg')} alt="Hotel Adhikrishna Arcade interior" /><img className="about-two" src={asset('eb57c837c55b214b.jpg')} alt="Air-conditioned hotel room" /></Reveal>
+      <Reveal className="about-images"><img className="about-one" src={asset('7276943ee58ea5c6.webp')} alt="Hotel Adhikrishna Arcade interior" /><img className="about-two" src={asset('eb57c837c55b214b.webp')} alt="Air-conditioned hotel room" /></Reveal>
     </div></section>
   )
 }
@@ -364,19 +363,23 @@ function BookingBand({ onSubmit }) {
 }
 
 function GalleryPage({ onSubmit }) {
-  return <><PageHero image="d5ddf7bd1f02f424.jpg" eyebrow="A Glimpse Inside" title="Gallery" /><section className="gallery-page section"><div className="container"><Reveal className="gallery-intro"><p className="eyebrow">Discover Hotel Adhikrishna Arcade</p><h2 className="section-title">A Story in Every Detail</h2><p>Explore our rooms and comfortable spaces before your arrival.</p></Reveal><div className="gallery-grid">{gallery.map(([image, title, category, variant]) => <Reveal as="figure" className={`gallery-item${variant ? ` gallery-item-${variant}` : ''}`} key={image}><img src={asset(image)} alt={title} /><figcaption><small>{category}</small><h3>{title}</h3></figcaption></Reveal>)}</div></div></section><BookingBand onSubmit={onSubmit} /></>
+  return <><PageHero image="d5ddf7bd1f02f424.webp" eyebrow="A Glimpse Inside" title="Gallery" /><section className="gallery-page section"><div className="container"><Reveal className="gallery-intro"><p className="eyebrow">Discover Hotel Adhikrishna Arcade</p><h2 className="section-title">A Story in Every Detail</h2><p>Explore our rooms and comfortable spaces before your arrival.</p></Reveal><div className="gallery-grid">{gallery.map(([image, title, category, variant]) => <Reveal as="figure" className={`gallery-item${variant ? ` gallery-item-${variant}` : ''}`} key={image}><img src={asset(image)} alt={title} /><figcaption><small>{category}</small><h3>{title}</h3></figcaption></Reveal>)}</div></div></section><BookingBand onSubmit={onSubmit} /></>
 }
 
 function ContactPage({ onSubmit }) {
-  return <><PageHero image="77a362626ca38286.jpg" eyebrow="We’re Here for You" title="Contact" /><section className="contact-page section"><div className="container contact-layout"><Reveal className="contact-copy"><p className="eyebrow">Get in Touch</p><h2 className="section-title">Plan Your Stay</h2><p>Whether you’re visiting Erode for business, attending a family function, or simply passing through, our team will be happy to help with your stay.</p><div className="contact-detail"><span>☎</span><div><small>Reservation</small><a href={`tel:${HOTEL_PHONE_LINK}`}>{HOTEL_PHONE_DISPLAY}</a></div></div><div className="contact-detail"><span>⌖</span><div><small>Address</small><p>Nachiappa Road, near Erode Bus Stand, Erode, Tamil Nadu</p><a className="direction-link" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a></div></div></Reveal><Reveal as="form" className="contact-form" onSubmit={onSubmit}><p className="eyebrow">WhatsApp Message</p><h2>How can we help?</h2><div className="form-row"><label><span className="sr-only">Name</span><input required name="name" placeholder="Your Name *" /></label><label><span className="sr-only">Email</span><input required type="email" name="email" placeholder="Email Address *" /></label></div><div className="form-row"><label><span className="sr-only">Phone</span><input type="tel" name="phone" placeholder="Phone Number" /></label><label><span className="sr-only">Subject</span><input name="subject" placeholder="Subject" /></label></div><label><span className="sr-only">Message</span><textarea required name="message" rows="6" placeholder="Your Message *" /></label><button className="gold-btn" type="submit">Send on WhatsApp</button></Reveal></div></section><section className="map-section section"><div className="container map-layout"><Reveal className="map-copy"><p className="eyebrow">Directions</p><h2 className="section-title">Find Us Near Erode Bus Stand</h2><p>Use the map below for directions to Hotel Adhikrishna Arcade on Nachiappa Road, Erode.</p><a className="gold-btn" href={MAPS_URL} target="_blank" rel="noreferrer">Open in Google Maps</a></Reveal><Reveal className="map-frame"><iframe src={MAPS_EMBED_URL} title="Hotel Adhikrishna Arcade location map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></Reveal></div></section></>
+  return <><PageHero image="77a362626ca38286.webp" eyebrow="We’re Here for You" title="Contact" /><section className="contact-page section"><div className="container contact-layout"><Reveal className="contact-copy"><p className="eyebrow">Get in Touch</p><h2 className="section-title">Plan Your Stay</h2><p>Whether you’re visiting Erode for business, attending a family function, or simply passing through, our team will be happy to help with your stay.</p><div className="contact-detail"><span>☎</span><div><small>Reservation</small><a href={`tel:${HOTEL_PHONE_LINK}`}>{HOTEL_PHONE_DISPLAY}</a></div></div><div className="contact-detail"><span>⌖</span><div><small>Address</small><p>Nachiappa Road, near Erode Bus Stand, Erode, Tamil Nadu</p><a className="direction-link" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a></div></div></Reveal><Reveal as="form" className="contact-form" onSubmit={onSubmit}><p className="eyebrow">WhatsApp Message</p><h2>How can we help?</h2><div className="form-row"><label><span className="sr-only">Name</span><input required name="name" placeholder="Your Name *" /></label><label><span className="sr-only">Email</span><input required type="email" name="email" placeholder="Email Address *" /></label></div><div className="form-row"><label><span className="sr-only">Phone</span><input type="tel" name="phone" placeholder="Phone Number" /></label><label><span className="sr-only">Subject</span><input name="subject" placeholder="Subject" /></label></div><label><span className="sr-only">Message</span><textarea required name="message" rows="6" placeholder="Your Message *" /></label><button className="gold-btn" type="submit">Send on WhatsApp</button></Reveal></div></section><section className="map-section section"><div className="container map-layout"><Reveal className="map-copy"><p className="eyebrow">Directions</p><h2 className="section-title">Find Us Near Erode Bus Stand</h2><p>Use the map below for directions to Hotel Adhikrishna Arcade on Nachiappa Road, Erode.</p><a className="gold-btn" href={MAPS_URL} target="_blank" rel="noreferrer">Open in Google Maps</a></Reveal><Reveal className="map-frame"><iframe src={MAPS_EMBED_URL} title="Hotel Adhikrishna Arcade location map" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></Reveal></div></section></>
 }
 
 function Footer() {
-  return <footer className="footer"><div className="container footer-grid"><div><img className="footer-logo" src={asset('adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" /><h3>About Hotel</h3><p>Hotel Adhikrishna Arcade is a comfortable city hotel near Erode Bus Stand, well suited to business travellers, families and transit guests.</p><button className="language" type="button">English &nbsp; ◉</button></div><div><h3>Explore</h3><nav aria-label="Footer">{navItems.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</nav></div><div><h3>Contact</h3><p>Nachiappa Road, near Erode Bus Stand<br />Erode, Tamil Nadu</p><a className="footer-phone" href={`tel:${HOTEL_PHONE_LINK}`}>☎ {HOTEL_PHONE_DISPLAY}</a><a className="footer-directions" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a><div className="socials"><a href="#instagram" aria-label="Instagram">◎</a><a href="#twitter" aria-label="Twitter">𝕏</a><a href="#youtube" aria-label="YouTube">▶</a><a href="#facebook" aria-label="Facebook">f</a></div></div></div><div className="copyright">© Copyright {new Date().getFullYear()} by Hotel Adhikrishna Arcade</div></footer>
+  return <footer className="footer"><div className="container footer-grid"><div><img className="footer-logo" src={asset('adhikrishna-arcade-logo-white.png')} alt="Hotel Adhikrishna Arcade Erode" /><h3>About Hotel</h3><p>Hotel Adhikrishna Arcade is a comfortable city hotel near Erode Bus Stand, well suited to business travellers, families and transit guests.</p></div><div><h3>Explore</h3><nav aria-label="Footer">{navItems.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</nav></div><div><h3>Contact</h3><p>Nachiappa Road, near Erode Bus Stand<br />Erode, Tamil Nadu</p><a className="footer-phone" href={`tel:${HOTEL_PHONE_LINK}`}>☎ {HOTEL_PHONE_DISPLAY}</a><a className="footer-directions" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a></div></div><div className="copyright">© Copyright {new Date().getFullYear()} by Hotel Adhikrishna Arcade<a className="ini-credit" href="https://www.inidigitalsolutions.com/" target="_blank" rel="noopener">Website made by <img src="/ini-digital-solutions-logo.png" alt="Ini Digital Solutions" width="99" height="30" loading="lazy" /></a></div></footer>
 }
 
 function FloatingWhatsApp() {
   return <a className="floating-whatsapp" href={whatsappUrl('Hello, I would like to check room availability at Hotel Adhikrishna Arcade.')} target="_blank" rel="noreferrer" aria-label="Chat with Hotel Adhikrishna Arcade on WhatsApp"><span className="wa-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M16.04 3.2c-7.05 0-12.78 5.67-12.78 12.66 0 2.23.59 4.4 1.7 6.31L3.16 28.8l6.84-1.78a12.87 12.87 0 0 0 6.03 1.51h.01c7.05 0 12.79-5.68 12.79-12.66S23.09 3.2 16.04 3.2Zm0 23.2h-.01c-1.9 0-3.76-.51-5.39-1.48l-.39-.23-4.06 1.06 1.08-3.92-.26-.4a10.43 10.43 0 0 1-1.62-5.57c0-5.82 4.78-10.55 10.65-10.55 2.84 0 5.51 1.1 7.52 3.09a10.43 10.43 0 0 1 3.12 7.46c0 5.82-4.77 10.54-10.64 10.54Zm5.84-7.89c-.32-.16-1.9-.93-2.2-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.49-2.57-1.58-.95-.84-1.59-1.88-1.78-2.2-.19-.32-.02-.49.14-.65.15-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.72-.98-2.35-.26-.62-.52-.53-.72-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.15 3.09 1.31 3.3.16.21 2.27 3.43 5.49 4.81.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.77 2.17-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z" /></svg></span><span className="wa-label">Chat on WhatsApp</span></a>
+}
+
+function NotFoundPage() {
+  return <><PageHero image="77a362626ca38286.webp" eyebrow="Error 404" title="Page Not Found" /><section className="section"><div className="container" style={{ textAlign: 'center' }}><p>Sorry, this page does not exist.</p><p><Link className="gold-btn" to="/">Go to Home Page</Link></p></div></section></>
 }
 
 function HomePage({ onSubmit, openVideo }) {
@@ -384,11 +387,11 @@ function HomePage({ onSubmit, openVideo }) {
 }
 
 function AboutPage() {
-  return <><PageHero image="8f5554b86d1f86b3.jpg" eyebrow="Welcome to Hotel Adhikrishna Arcade" title="About Us" /><About /><AboutDetails /><AboutPromise /><Facilities /></>
+  return <><PageHero image="8f5554b86d1f86b3.webp" eyebrow="Welcome to Hotel Adhikrishna Arcade" title="About Us" /><About /><AboutDetails /><AboutPromise /><Facilities /></>
 }
 
 function RoomsPage({ onSubmit }) {
-  return <><PageHero image="64239565107bbe44.jpg" eyebrow="Rest in Exceptional Comfort" title="Rooms & Suites" /><Rooms /><BookingBand onSubmit={onSubmit} /></>
+  return <><PageHero image="64239565107bbe44.webp" eyebrow="Rest in Exceptional Comfort" title="Rooms & Suites" /><Rooms /><BookingBand onSubmit={onSubmit} /></>
 }
 
 function App() {
@@ -403,10 +406,25 @@ function App() {
     setMenuOpen(false)
   }, [location.pathname])
   useEffect(() => {
-    const meta = pageMeta[location.pathname] || defaultMeta
+    const path = location.pathname.replace(/\/+$/, '') || '/'
+    const known = path === '/' || Boolean(pageMeta[path])
+    const meta = known ? (pageMeta[path] || defaultMeta) : notFoundMeta
     document.title = meta.title
-    const description = document.querySelector('meta[name="description"]')
-    if (description) description.setAttribute('content', meta.description)
+    const setMeta = (attr, key, value) => {
+      let el = document.querySelector(`meta[${attr}="${key}"]`)
+      if (!el) { el = document.createElement('meta'); el.setAttribute(attr, key); document.head.appendChild(el) }
+      el.setAttribute('content', value)
+    }
+    setMeta('name', 'description', meta.description)
+    setMeta('property', 'og:title', meta.title)
+    setMeta('property', 'og:description', meta.description)
+    setMeta('name', 'robots', known ? 'index, follow' : 'noindex')
+    let canonical = document.querySelector('link[rel="canonical"]')
+    if (known) {
+      if (!canonical) { canonical = document.createElement('link'); canonical.setAttribute('rel', 'canonical'); document.head.appendChild(canonical) }
+      canonical.setAttribute('href', `${SITE_URL}${path === '/' ? '/' : path}`)
+      setMeta('property', 'og:url', `${SITE_URL}${path === '/' ? '/' : path}`)
+    } else if (canonical) canonical.remove()
   }, [location.pathname])
   useEffect(() => {
     const update = () => setScrolled(window.scrollY > 90)
@@ -485,7 +503,7 @@ function App() {
   return <>
     <a className="skip-link" href="#main">Skip to content</a>
     <Header scrolled={scrolled} menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-    <main id="main"><Routes><Route path="/" element={<HomePage onSubmit={handleBookingSubmit} openVideo={() => setVideoOpen(true)} />} /><Route path="/about" element={<AboutPage />} /><Route path="/about-us" element={<AboutPage />} /><Route path="/rooms" element={<RoomsPage onSubmit={handleBookingSubmit} />} /><Route path="/gallery" element={<GalleryPage onSubmit={handleBookingSubmit} />} /><Route path="/contact" element={<ContactPage onSubmit={handleContactSubmit} />} /><Route path="/contact-us" element={<ContactPage onSubmit={handleContactSubmit} />} /><Route path="*" element={<HomePage onSubmit={handleBookingSubmit} openVideo={() => setVideoOpen(true)} />} /></Routes></main>
+    <main id="main"><Routes><Route path="/" element={<HomePage onSubmit={handleBookingSubmit} openVideo={() => setVideoOpen(true)} />} /><Route path="/about" element={<AboutPage />} /><Route path="/about-us" element={<AboutPage />} /><Route path="/rooms" element={<RoomsPage onSubmit={handleBookingSubmit} />} /><Route path="/gallery" element={<GalleryPage onSubmit={handleBookingSubmit} />} /><Route path="/contact" element={<ContactPage onSubmit={handleContactSubmit} />} /><Route path="/contact-us" element={<ContactPage onSubmit={handleContactSubmit} />} /><Route path="*" element={<NotFoundPage />} /></Routes></main>
     <Footer />
     <FloatingWhatsApp />
     <button className={`to-top${scrolled ? ' visible' : ''}`} type="button" aria-label="Back to top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>⌃</button>
